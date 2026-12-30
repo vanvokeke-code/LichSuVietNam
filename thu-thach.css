@@ -1,0 +1,197 @@
+/* Trang Thử thách lịch sử: nạp sau style.css */
+
+.trang-giay.trang-thu-thach {
+  max-width: 640px;
+}
+
+.gioi-thieu-tt {
+  text-align: center;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.pham-vi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.pham-vi button {
+  font-family: inherit;
+  font-size: 15px;
+  padding: 7px 14px;
+  color: var(--mau-chinh);
+  background-color: transparent;
+  border: 1px solid var(--mau-chinh);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pham-vi button:hover,
+.pham-vi button.dang-chon {
+  color: var(--mau-nut-chu);
+  background-color: var(--mau-chinh);
+}
+
+.so-cau {
+  text-align: center;
+  color: var(--mau-phu);
+  font-size: 15px;
+  margin: 0 0 24px;
+}
+
+.nut-chinh {
+  display: block;
+  margin: 24px auto 0;
+  padding: 12px 34px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--mau-nut-chu);
+  background-color: var(--mau-chinh);
+  border: 2px solid var(--mau-chinh);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nut-chinh:hover {
+  opacity: 0.88;
+}
+
+.pham-vi button:focus-visible,
+.nut-chinh:focus-visible,
+.lua-chon button:focus-visible,
+.cau-hoi:focus-visible,
+.giai-thich a:focus-visible,
+.cau-sai a:focus-visible {
+  outline: 3px solid var(--mau-chinh);
+  outline-offset: 2px;
+}
+
+.dau-cau {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: var(--mau-phu);
+  margin: 0 0 8px;
+}
+
+.thanh-tien-do {
+  height: 8px;
+  border: 1px solid var(--mau-chinh);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0 0 22px;
+}
+
+.tien-do {
+  height: 100%;
+  background-color: var(--mau-chinh);
+}
+
+.trang-giay h3.cau-hoi {
+  margin: 0 0 18px;
+  font-size: 21px;
+  line-height: 1.5;
+  color: var(--mau-chu);
+}
+
+.lua-chon {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.lua-chon button {
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  font-size: 17px;
+  line-height: 1.5;
+  padding: 12px 14px;
+  color: var(--mau-chu);
+  background-color: transparent;
+  border: 1.5px solid var(--mau-chinh);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lua-chon button:hover:not(:disabled) {
+  background-color: rgba(128, 128, 128, 0.14);
+}
+
+.lua-chon button:disabled {
+  color: var(--mau-chu);
+  opacity: 1;
+  cursor: default;
+}
+
+.lua-chon button.dung {
+  border-color: #2e7d32;
+  background-color: rgba(46, 125, 50, 0.2);
+}
+
+.lua-chon button.dung::after {
+  content: "  ✓";
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.lua-chon button.sai {
+  border-color: #b3261e;
+  background-color: rgba(179, 38, 30, 0.18);
+}
+
+.lua-chon button.sai::after {
+  content: "  ✗";
+  font-weight: bold;
+  color: #b3261e;
+}
+
+.giai-thich {
+  margin: 18px 0 0;
+  padding: 10px 14px;
+  border-left: 4px solid var(--mau-chinh);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.giai-thich a,
+.cau-sai a {
+  color: var(--mau-chinh);
+  font-weight: bold;
+}
+
+.diem-so {
+  text-align: center;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: var(--mau-chinh);
+  margin: 0 0 6px;
+}
+
+.cau-sai {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cau-sai li {
+  padding: 12px 0;
+  border-bottom: 1px dotted var(--mau-chinh);
+}
+
+.cau-sai p {
+  margin: 0 0 4px;
+  line-height: 1.6;
+}
+
+.cau-sai-dap {
+  color: var(--mau-phu);
+  font-size: 16px;
+}

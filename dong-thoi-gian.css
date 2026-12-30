@@ -1,0 +1,124 @@
+/* Trang dòng thời gian: nạp sau style.css */
+
+.trang-giay.trang-rong {
+  max-width: 720px;
+}
+
+.loi-gioi-thieu {
+  text-align: center;
+  line-height: 1.7;
+  margin: 0 0 24px;
+}
+
+.bo-loc {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 32px;
+}
+
+.bo-loc button {
+  font-family: inherit;
+  font-size: 15px;
+  padding: 7px 14px;
+  color: var(--mau-chinh);
+  background-color: transparent;
+  border: 1px solid var(--mau-chinh);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.bo-loc button:hover,
+.bo-loc button.dang-chon {
+  color: var(--mau-nut-chu);
+  background-color: var(--mau-chinh);
+}
+
+.bo-loc button:focus-visible,
+.moc a:focus-visible {
+  outline: 3px solid var(--mau-chinh);
+  outline-offset: 2px;
+}
+
+.dong-thoi-gian {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 34px;
+  position: relative;
+}
+
+/* Sợi chỉ dọc nối các mốc */
+.dong-thoi-gian::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  background-color: var(--mau-chinh);
+  opacity: 0.35;
+}
+
+.moc {
+  position: relative;
+  margin: 0 0 26px;
+  --mau-moc: #7a1f1f;
+}
+
+.moc.p1 { --mau-moc: #8a5a1c; }
+.moc.p2 { --mau-moc: #2f4f5f; }
+.moc.p3 { --mau-moc: #7a1f1f; }
+.moc.p4 { --mau-moc: #4a2c8b; }
+
+/* Chấm tròn: màu theo phần của sách */
+.moc::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 8px;
+  width: 15px;
+  height: 15px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background-color: var(--mau-moc);
+  box-shadow: 0 0 0 4px var(--mau-giay);
+}
+
+.moc .nam {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--mau-moc);
+}
+
+.moc h3 {
+  margin: 4px 0 4px;
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--mau-chu);
+}
+
+.moc p {
+  margin: 0 0 6px;
+  line-height: 1.7;
+  font-size: 16px;
+  color: var(--mau-phu);
+}
+
+.moc a {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--mau-chinh);
+  text-decoration: none;
+}
+
+.moc a:hover {
+  text-decoration: underline;
+}
+
+/* Chế độ tối: chấm và năm dùng màu vàng cho dễ nhìn */
+body.che-do-toi .moc {
+  --mau-moc: #e0b66a;
+}
